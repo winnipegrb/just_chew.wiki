@@ -53,3 +53,8 @@
   - Using the provided `#welcome_cards` helper, loop through cards.
   - Inside the cards loop, create a div with a class of `.col-xs-4`.
   - Inside the column div, render the provided `_card` partial passing the current card as a local variable.
+
+
+# Marking
+
+Once you've completed all lab sections, run the project's test suite with `bundle exec rspec`. Once RSpec is finished, you will receive a percentage mark based on what tests pass and fail. If you got anything wrong, don't give up! Keep refactoring your code until all tests are passing.
