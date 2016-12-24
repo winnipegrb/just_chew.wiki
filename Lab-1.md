@@ -32,3 +32,15 @@
     - Create 3 links with icons for `twitter`, `facebook`, and `google-plus`.
     - Make sure these links have a class of `nav-link`.
     - Make sure these link icons have a class of `fa-2x`.
+
+## Banner
+
+1. Open `app/views/application/welcome.html.slim`.
+2. Replace the `.welcome` header with the following:
+  - Create a div with an ID of `#main-banner`.
+  - Inside the main banner div, create an h1 with a class of `.display-3` and text `Order delivery or take-out!`.
+  - Below the title heading, create an h2 with a class of `.display-4` and text `Choose from a variety of local restaurants`.
+  - Below the subtitle heading, using [SimpleForm](https://github.com/plataformatec/simple_form), add the following:
+    - Create a search form with a method of `get` and a class of `.form-inline`.
+    - Add an address input to the form with the placeholder `123 Fake St.`.
+    - Add a submit button to the form with the value `Go` and class `.btn.btn-primary`.
