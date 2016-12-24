@@ -44,3 +44,12 @@
     - Create a search form with a method of `get` and a class of `.form-inline`.
     - Add an address input to the form with the placeholder `123 Fake St.`.
     - Add a submit button to the form with the value `Go` and class `.btn.btn-primary`.
+
+## Cards
+
+1. Open `app/views/application/welcome.html.slim`.
+2. Below the main banner, create a div with an ID of `#cards` and a class of `.row`.
+3. Inside the cards div, add the following cards:
+  - Using the provided `#welcome_cards` helper, loop through cards.
+  - Inside the cards loop, create a div with a class of `.col-xs-4`.
+  - Inside the column div, render the provided `_card` partial passing the current card as a local variable.
