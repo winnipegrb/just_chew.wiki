@@ -17,3 +17,18 @@
   - Make the nav item float to the right with the `.float-xs-right` class.
   - The nav item link href should be an empty hash (`#`).
   - The nav item text should be `Log In`.
+
+## Footer
+
+1. Open `app/views/layouts/_footer.html.slim`.
+2. Replace the `.navbar` div with the following:
+  - Create a div with an ID of `#copyleft`.
+  - Inside the copyleft div, create another div with a class of `.navbar.nav-inline`.
+  - Inside the navbar div, render a copyleft icon with the current year.
+3. Above the copyleft div, add the following:
+  - Create a div with an ID of `#social-media`.
+  - Inside the social media div, create another div with a class of `.navbar.nav-inline`.
+  - Inside the navbar div, add the following links:
+    - Create 3 links with icons for `twitter`, `facebook`, and `google-plus`.
+    - Make sure these links have a class of `nav-link`.
+    - Make sure these link icons have a class of `fa-2x`.
