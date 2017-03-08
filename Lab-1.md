@@ -59,3 +59,12 @@
 # Marking
 
 Once you've completed all lab sections, run the project's test suite with `bundle exec rspec`. Once RSpec is finished, you will receive a percentage mark based on what tests pass and fail. If you got anything wrong, don't give up! Keep refactoring your code until all tests are passing.
+
+## Resources
+
+- https://github.com/slim-template/slim#syntax-example
+- http://guides.rubyonrails.org/action_view_overview.html#overview-of-helpers-provided-by-action-view
+- http://api.rubyonrails.org/classes/ActionView/Helpers.html
+- https://github.com/bokmann/font-awesome-rails#helpers
+- https://github.com/plataformatec/simple_form#usage
+- http://api.rubyonrails.org/classes/ActionView/PartialRenderer.html
