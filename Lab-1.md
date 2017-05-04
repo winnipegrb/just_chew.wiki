@@ -1,9 +1,9 @@
 # Setup
 
-1. [Fork](https://github.com/gmcgibbon/just_chew#fork-destination-box) this project.
-2. Check out the `lab_1_prep` branch.
-3. Install prerequisites outlined in the [README](https://github.com/winnipegrb/just_chew#prerequisites).
-4. Get the app running following the steps in the [README](https://github.com/winnipegrb/just_chew#getting-started).
+1. [Fork](https://github.com/winnipegrb/just_chew#fork-destination-box) this project.
+2. Clone your forked project (`git clone https://github.com/winnipegrb/just_chew.git`).
+3. Check out the `lab_1_prep` branch (`git checkout lab_1_prep`).
+4. Follow the steps in the [README](https://github.com/winnipegrb/just_chew#just-chew) to get the app running (vagrant works with default configuration).
 
 # Lab
 
