@@ -1,9 +1,9 @@
 # Setup
 
-1. [Fork](https://github.com/gmcgibbon/just_chew#fork-destination-box) this project.
+1. [Fork](https://github.com/winnipegrb/just_chew#fork-destination-box) this project.
 2. Clone your forked project (`git clone https://github.com/winnipegrb/just_chew.git`).
 3. Check out the `lab_2_prep` branch (`git checkout lab_2_prep`).
-4. Follow the steps in the [README](https://github.com/winnipegrb/just_chew#getting-started) to get the app running (vagrant works with default configuration).
+4. Follow the steps in the [README](https://github.com/winnipegrb/just_chew#just-chew) to get the app running (vagrant works with default configuration).
 5. Seed the database with `bundle exec rails db:seed`.
 
 # Lab
