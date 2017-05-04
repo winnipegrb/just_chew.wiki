@@ -38,7 +38,7 @@
 ## ProfilesController
 
 1. Open `app/controllers/profiles_controller.rb`.
-2. Create a `before_action` callback to require users be logged in.
+2. Using [Clearance](https://github.com/thoughtbot/clearance), create a `before_action` callback to require users be logged in.
 3. Add a private method `#user_params` method:
   - Require params have a `:user` key
   - Permit user params to change `:first_name`, `:last_name`, `:email`, and `:password` attributes.
@@ -55,7 +55,7 @@
 
 1. Open `app/controllers/order/preferences_controller.rb`.
 2. Replace the superclass of this controller with `ApiController`.
-3. Create a `before_action` callback to require users be logged in.
+3. Using [Clearance](https://github.com/thoughtbot/clearance), create a `before_action` callback to require users be logged in.
 4. Create a `before_action` callback for `#load_order_preference`.
 5. Add a private `#load_order_preference` method:
   - Load the currently logged in user's order preference.
