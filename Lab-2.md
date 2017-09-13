@@ -19,7 +19,8 @@
 
 1. Open `app/controllers/restaurants_controller.rb`.
 2. Replace the superclass of this controller with `OrderingController`.
-3. In the `#index` action:
+3. Create a `before_action` callback for `#load_restaurants`.
+4. Add a private method `#load_restaurants`:
   - Load all restaurants ordered by `:updated_at`.
   - Assign the result of the restaurants query to `@restaurants`.
 
